@@ -1,9 +1,12 @@
 # Hospital-Length-of-Stay-Prediction
+
 Neural Network (HealthTech Innovations)
+
 ## Overview
 - This project focuses on predicting patient length of stay (LOS) at hospitals using a neural network implemented in TensorFlow/Keras. Accurate LOS predictions are critical for hospital administrators to optimize resource allocation, staff scheduling, and financial planning.
 - The dataset contains patient demographics, admission details, diagnosis codes, insurance type, and various health indicators. By leveraging machine learning, this project aims to provide actionable insights to improve hospital efficiency and patient care.
-- Project Workflow
+  
+###Project Workflow
 #### Step 0: Libraries and Data Loading
 - Imported essential libraries including pandas, numpy, matplotlib, seaborn, and tensorflow.keras.
 - Set random seeds to ensure reproducibility.
